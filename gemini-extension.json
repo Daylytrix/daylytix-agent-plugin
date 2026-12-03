@@ -1,0 +1,11 @@
+{
+  "name": "daylytix",
+  "version": "0.1.0",
+  "description": "SEO and GEO audits, Search Console, Google Analytics, AI visibility and keyword research from your Daylytix account.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "daylytix": {
+      "httpUrl": "https://app.daylytix.com/mcp"
+    }
+  }
+}
